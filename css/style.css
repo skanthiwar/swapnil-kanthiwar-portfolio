@@ -299,3 +299,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .section + .section:has(.cta) { padding-top: 0; }
 .btn[hidden] { display: none; }
 @media (max-width: 760px) { .nav-links { background: var(--bg-soft); box-shadow: 0 24px 50px -16px #000; } }
+
+/* Mobile overlaps: keep the experience badge clear of the WhatsApp button,
+   and the dialog close button clear of the Right Choice banner text */
+@media (max-width: 620px) { .float-badge.two { left: -8px; right: auto; top: 20px; } }
+.dialog img[src$="rightchoice.jpg"] { object-fit: contain; background: #d6d6d4; }
