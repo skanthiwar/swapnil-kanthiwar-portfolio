@@ -1,373 +1,230 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page</title>
-
-    <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-  <link rel="stylesheet" href="css/style.css" />
-
-     <!-- Font Awesome CDN -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer"/>
-    <link rel="icon" href="assets/favicon.png" type="image/x-icon">
-
-    <!-- Favicon for browser tab -->
-<!-- <link rel="icon" href="assets/images/logo.png" type="image/png"> -->
-
-<!-- Open Graph for social sharing -->
-<meta property="og:title" content="Swapnil Kanthiwar – Personal Portfolio">
-<meta property="og:description" content="Modern portfolio of Swapnil Kanthiwar – Full Stack Developer, featuring sleek design, projects, and contact.">
-<meta property="og:image" content="https://skanthiwar.github.io/swapnil-kanthiwar-portfolio/assets/images/og-image.png">
-<meta property="og:url" content="https://skanthiwar.github.io/swapnil-kanthiwar-portfolio/">
-<meta property="og:type" content="website">
-
-<!-- Twitter Card for better Twitter sharing -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Swapnil Kanthiwar – Personal Portfolio">
-<meta name="twitter:description" content="Modern portfolio of Swapnil Kanthiwar – Full Stack Developer, featuring sleek design, projects, and contact.">
-<meta name="twitter:image" content="https://skanthiwar.github.io/swapnil-kanthiwar-portfolio/assets/images/og-image.png">
-
- 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swapnil Kanthiwar – Full Stack Developer &amp; UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Swapnil Kanthiwar, Full Stack Developer and UI/UX Designer: projects, skills and contact.">
+  <meta name="theme-color" content="#06080f">
+  <meta property="og:title" content="Swapnil Kanthiwar – Full Stack Developer &amp; UI/UX Designer">
+  <meta property="og:description" content="Portfolio of Swapnil Kanthiwar, Full Stack Developer and UI/UX Designer: projects, skills and contact.">
+  <meta property="og:image" content="https://skanthiwar.github.io/swapnil-kanthiwar-portfolio/assets/images/og-image.png">
+  <meta property="og:url" content="https://skanthiwar.github.io/swapnil-kanthiwar-portfolio/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/web/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="announcement-bar">
-  🚀 Open for freelance UI/UX & GoHighLevel projects — <a href="contact.html">Let's Talk</a>
-</div>
-
-<!-- Header -->
-<header class="swapnil-header navbar navbar-expand-lg navbar-dark">
-  <div class="container-fluid">
-    <a href="index.html" class="navbar-brand">
-      <img src="assets/images/swapnil_logo.png" alt="Swapnil Logo" height="40">
-      <span>Swapnil</span>
-    </a>
-    <button
-      class="navbar-toggler"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#navbarNav"
-      aria-controls="navbarNav"
-      aria-expanded="false"
-      aria-label="Toggle navigation"
-    >
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-      <ul class="navbar-nav">
-        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a href="index.html" class="brand"><img src="assets/images/web/logo.png" alt="" width="31" height="40">Swapnil</a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars" aria-hidden="true"></i></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
-    </div>
-  </div>
-</header>
+    </nav>
+    <div class="progress"></div>
+  </header>
 
-<!-- ===== Hero Section ===== -->
-<section class="hero section" id="home">
-  <div class="container">
-    <h1 class="hero-title-float fade-in">Hi, I'm <span>Swapnil Kanthiwar</span></h1>
-    <p class="fade-in"><span id="typed-role"></span></p>
-    
-    <div class="hero-buttons fade-in">
-  <a href="assets/Swapnil_Kanthiwar_Resume.pdf" class="btn fade-in" download>📄 Download Resume</a>
+  <main id="main">
+    <section class="hero">
+      <div class="backdrop"><span class="blob a"></span><span class="blob b"></span></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="status"><i></i>Open for freelance UI/UX &amp; GoHighLevel projects</span>
+          <p class="greeting" id="greeting">Hello</p>
+          <h1>I'm <span class="gradient-text">Swapnil Kanthiwar</span></h1>
+          <p class="hero-role" id="typed-role" data-lines='["Fullstack Developer · UI/UX Designer","Specialist in GoHighLevel CRM Automation","Building Responsive &amp; Scalable Web Apps","Delivering Clean Code &amp; Creative Designs","Transforming Ideas into Digital Solutions"]'>Fullstack Developer · UI/UX Designer</p>
+          <p class="hero-lead">I craft seamless digital experiences through creativity and technical expertise, from interface design to CRM automation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html">View my work <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn" href="assets/Swapnil_Kanthiwar_Resume.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download resume</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <img src="assets/images/web/portrait.jpg" alt="Swapnil Kanthiwar">
+          <div class="float-badge one"><strong>20+</strong>Projects</div>
+          <div class="float-badge two"><strong>2+</strong>Years experience</div>
+        </div>
+      </div>
+    </section>
 
-<!--   <a href="about.html#certificates" class="btn">🎓 View My Certifications</a> -->
-</div>
-
-  </div>
-</section>
-
-
-<p class="greeting-message" id="greeting-message"></p>
-
-<!-- ===== Services Section ===== -->
-<section class="services section" id="services">
-  <div class="container">
-    <h2 class="section-title">What I Do</h2>
-    <div class="services-grid">
-      <article class="service-card fade-in delay-2">
-        <h3>UI/UX Design</h3>
-        <p>Creating user-friendly interfaces with a focus on usability and aesthetics.</p>
-      </article>
-      <article class="service-card fade-in delay-2">
-        <h3>Web Development</h3>
-        <p>Building fast, responsive websites using modern tech stacks.</p>
-      </article>
-      <article class="service-card fade-in delay-2">
-        <h3>CRM Integration</h3>
-        <p>Experience with GoHighLevel, HubSpot, ActiveCampaign, and more.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Tech Stack Section ===== -->
-<section class="tech-stack section" id="tech">
-  <div class="container">
-    <h2 class="section-title">Tech I Work With</h2>
-    <div class="tech-logos">
-      <img src="assets/images/HTML.png" alt="HTML" />
-      <img src="assets/images/CSS.png" alt="CSS" />
-      <img src="assets/images/js.png" alt="JavaScript" />
-      <img src="assets/images/PHP-logo.png" alt="PHP" />
-      <img src="assets/images/jquery1.png" alt="jQuery" />
-      <img src="assets/images/figma.png" alt="Figma" />
-      <!-- <img src="assets/images/shopify-logo.png" alt="Shopify" /> -->
-      <img src="assets/images/gohighlevel.jpeg" alt="GoHighLevel" />
-    </div>
-  </div>
-</section>
-
-<!-- Featured Projects -->
-<section id="projects-section" class="featured-projects-container">
-  <h2 class="section-title">Featured Projects</h2>
-  <div class="featured-projects-grid">
-
-    <!-- Project 1 -->
-    <div class="featured-box-1">
-      <h3>Village Mart</h3>
-      <p>Developed online store with intuitive design and user experience.</p>
-      <button class="popup-trigger-1">View Project</button>
+    <div class="marquee" aria-label="Technologies">
+      <div class="marquee-track"><ul><li><i class="fab fa-html5" aria-hidden="true"></i>HTML5</li><li><i class="fab fa-css3-alt" aria-hidden="true"></i>CSS3</li><li><i class="fab fa-js" aria-hidden="true"></i>JavaScript</li><li><i class="fab fa-php" aria-hidden="true"></i>PHP</li><li><i class="fas fa-code" aria-hidden="true"></i>jQuery</li><li><i class="fab fa-react" aria-hidden="true"></i>React</li><li><i class="fab fa-figma" aria-hidden="true"></i>Figma</li><li><i class="fab fa-wordpress" aria-hidden="true"></i>WordPress</li><li><i class="fas fa-bolt" aria-hidden="true"></i>GoHighLevel</li><li><i class="fab fa-hubspot" aria-hidden="true"></i>HubSpot</li></ul><ul aria-hidden="true"><li><i class="fab fa-html5" aria-hidden="true"></i>HTML5</li><li><i class="fab fa-css3-alt" aria-hidden="true"></i>CSS3</li><li><i class="fab fa-js" aria-hidden="true"></i>JavaScript</li><li><i class="fab fa-php" aria-hidden="true"></i>PHP</li><li><i class="fas fa-code" aria-hidden="true"></i>jQuery</li><li><i class="fab fa-react" aria-hidden="true"></i>React</li><li><i class="fab fa-figma" aria-hidden="true"></i>Figma</li><li><i class="fab fa-wordpress" aria-hidden="true"></i>WordPress</li><li><i class="fas fa-bolt" aria-hidden="true"></i>GoHighLevel</li><li><i class="fab fa-hubspot" aria-hidden="true"></i>HubSpot</li></ul></div>
     </div>
 
-    <!-- Project 2 -->
-    <div class="featured-box-2">
-      <h3>Axiom TechGuru</h3>
-      <p>Enhanced digital presence with modern, user-centric web experience.</p>
-      <button class="popup-trigger-2">View Project</button>
+    <section class="section">
+      <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Services</span>
+        <h2>What I do</h2>
+      </div>
+        <div class="grid-3">
+          <article class="card reveal"><div class="icon-box"><i class="fas fa-pen-ruler" aria-hidden="true"></i></div><h3>UI/UX Design</h3><p>Creating user-friendly interfaces with a focus on usability and aesthetics.</p></article>
+          <article class="card reveal"><div class="icon-box"><i class="fas fa-code" aria-hidden="true"></i></div><h3>Web Development</h3><p>Building fast, responsive websites using modern tech stacks.</p></article>
+          <article class="card reveal"><div class="icon-box"><i class="fas fa-diagram-project" aria-hidden="true"></i></div><h3>CRM Integration</h3><p>Experience with GoHighLevel, HubSpot, ActiveCampaign, and more.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Featured projects</h2>
+        <p>A selection of websites and web apps I have designed and built.</p>
+      </div>
+        <div class="grid-3">
+        <article class="card project reveal" data-category="wordpress">
+          <div class="project-media"><img src="assets/images/web/villagemart.jpg" alt="Village Mart preview" loading="lazy"></div>
+          <div class="project-body">
+            <span class="project-role">WordPress Developer</span>
+            <h3>Village Mart</h3>
+            <p>E-commerce store for eco-friendly products with intuitive navigation.</p>
+            <div class="project-more"><p>Developed the villagemart.shop e-commerce website with responsive design and intuitive navigation to enhance user experience.</p><p>Implemented eco-friendly product showcases to promote sustainable living and increase community engagement.</p></div>
+            <ul class="tags"><li>WordPress</li><li>Responsive Design</li><li>Eco-Friendly</li></ul>
+            <div class="project-actions">
+              <button type="button" class="link-btn" data-details>Details <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+              <a class="link-btn" data-live href="https://villagemart.shop" target="_blank" rel="noopener">Live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="card project reveal" data-category="frontend">
+          <div class="project-media"><img src="assets/images/web/axiom.jpg" alt="Axiom TechGuru preview" loading="lazy"></div>
+          <div class="project-body">
+            <span class="project-role">Front-End &amp; Lead Developer</span>
+            <h3>Axiom TechGuru</h3>
+            <p>Modern, user-centric web experience with responsive landing pages.</p>
+            <div class="project-more"><p>Led front-end development, designing responsive landing pages using HTML, CSS, and Bootstrap.</p><p>Coordinated the development team, conducted cross-browser testing, and ensured usability across platforms.</p></div>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
+            <div class="project-actions">
+              <button type="button" class="link-btn" data-details>Details <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+              <a class="link-btn" data-live href="https://axiomtechguru.com/" target="_blank" rel="noopener">Live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="card project reveal" data-category="frontend">
+          <div class="project-media"><img src="assets/images/web/bookshare.jpg" alt="Book Share preview" loading="lazy"></div>
+          <div class="project-body">
+            <span class="project-role">Front-End Developer</span>
+            <h3>Book Share</h3>
+            <p>A friendly platform to share and donate books easily.</p>
+            <div class="project-more"><p>Created interactive and user-friendly “Donate Book” section, improving platform functionality and engagement.</p><p>Tested compatibility across multiple devices and browsers, ensuring seamless user experience.</p></div>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-actions">
+              <button type="button" class="link-btn" data-details>Details <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </article>
+        <article class="card project reveal" data-category="fullstack">
+          <div class="project-media"><img src="assets/images/web/rightchoice.jpg" alt="Right Choice Tailor preview" loading="lazy"></div>
+          <div class="project-body">
+            <span class="project-role">Full Stack Developer</span>
+            <h3>Right Choice Tailor</h3>
+            <p>Website showcasing tailoring services, bookings and customer engagement.</p>
+            <div class="project-more"><p>Developed full-stack web application using HTML, CSS, Bootstrap, JavaScript, MySQL, and PHP.</p><p>Designed responsive UI and implemented features enabling service providers to communicate with customers effectively.</p></div>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li><li>MySQL</li><li>PHP</li></ul>
+            <div class="project-actions">
+              <button type="button" class="link-btn" data-details>Details <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </article>
+        <article class="card project reveal" data-category="fullstack">
+          <div class="project-media"><img src="assets/images/web/cashcalculator.jpg" alt="Cash Calculator preview" loading="lazy"></div>
+          <div class="project-body">
+            <span class="project-role">Full Stack Developer</span>
+            <h3>Cash Calculator</h3>
+            <p>Responsive cash calculator with real-time totals.</p>
+            <div class="project-more"><p>Developed a responsive web application using HTML, CSS, Bootstrap, and JavaScript.</p><p>Simplified the currency calculation process for users and small businesses.</p></div>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
+            <div class="project-actions">
+              <button type="button" class="link-btn" data-details>Details <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+              <a class="link-btn" data-live href="https://skanthiwar.github.io/cash-calculator/" target="_blank" rel="noopener">Live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="card project reveal" data-category="frontend">
+          <div class="project-media"><img src="assets/images/web/adarsh.jpg" alt="Adarsh Classes preview" loading="lazy"></div>
+          <div class="project-body">
+            <span class="project-role">Front-End Developer</span>
+            <h3>Adarsh Classes</h3>
+            <p>Educational website with a clean UI and responsive layout.</p>
+            <div class="project-more"><p>Engineered a responsive educational website with structured course listings and an accessible, user-friendly interface.</p><p>Crafted a fresh digital identity for the Adarsh coaching brand.</p></div>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
+            <div class="project-actions">
+              <button type="button" class="link-btn" data-details>Details <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+              <a class="link-btn" data-live href="https://adarshclasses.co.in/" target="_blank" rel="noopener">Live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Testimonials</span>
+        <h2>What people say</h2>
+      </div>
+        <div class="grid-3">
+          <blockquote class="card quote reveal"><p>Swapnil is a highly creative and dependable UI/UX designer.</p><footer><strong>Priya Sharma</strong>Project Manager</footer></blockquote>
+          <blockquote class="card quote reveal"><p>An absolute team player with great UX delivery.</p><footer><strong>Rahul Jain</strong>Developer Lead</footer></blockquote>
+          <blockquote class="card quote reveal"><p>Working with Swapnil was an amazing experience.</p><footer><strong>Anjali Mehta</strong>UX Researcher</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Have a project in mind?</h2>
+          <p>Open for freelance UI/UX &amp; GoHighLevel projects.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="contact.html">Let's talk <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn" href="mailto:skanthiwar1@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> Email me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <button type="button" class="dialog-close" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+      <img src="assets/images/web/villagemart.jpg" alt="">
+      <div class="dialog-body">
+        <span class="project-role"></span>
+        <h3 id="dialog-title"></h3>
+        <div class="dialog-text"></div>
+        <ul class="tags"></ul>
+        <a class="btn btn-primary" target="_blank" rel="noopener" href="projects.html">Visit live site</a>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; 2026 Swapnil Kanthiwar. All rights reserved.</p>
+      <div class="socials">
+        <a href="mailto:skanthiwar1@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/swapnil-kanthiwar-648906176" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://github.com/skanthiwar" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+      </div>
     </div>
+  </footer>
 
-    <!-- Project 3 -->
-    <div class="featured-box-3">
-      <h3>Book Share</h3>
-      <p>Created user-friendly platform to share and donate books easily.</p>
-      <button class="popup-trigger-3">View Project</button>
-    </div>
+  <a class="whatsapp" href="https://wa.me/917385738607" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
 
-    <!-- Project 4 -->
-    <div class="featured-box-4">
-      <h3>Right Choice Tailor</h3>
-      <p>Designed modern website to showcase tailoring services and bookings.</p>
-      <button class="popup-trigger-4">View Project</button>
-    </div>
-
-    <!-- Project 5 -->
-    <div class="featured-box-5">
-      <h3>Cash Calculator</h3>
-      <p>Developed responsive cash calculator with real-time total and UX.</p>
-      <button class="popup-trigger-5">View Project</button>
-    </div>
-
-    <!-- Project 6 -->
-    <div class="featured-box-6">
-      <h3>Adarsh Classes</h3>
-      <p>Designed educational website with clean UI and responsive layout.</p>
-      <button class="popup-trigger-6">View Project</button>
-    </div>
-
-  </div>
-</section>
-
-<!-- Modals -->
-<!-- Modal for Village Mart -->
-<div id="popup-project-1" class="popup-project">
-  <div class="popup-content">
-    <span class="popup-close-1">&times;</span>
-    <h3>Village Mart - Details</h3>
-    <p>Showcased eco-products to boost sustainability and community interest.</p>
-    <button class="btn" onclick="window.open('https://villagemart.shop', '_blank')">Live Demo</button>
-  </div>
-</div>
-
-<!-- Modal for Axiom TechGuru -->
-<div id="popup-project-2" class="popup-project">
-  <div class="popup-content">
-    <span class="popup-close-2">&times;</span>
-    <h3>Axiom TechGuru - Details</h3>
-    <p>Designed user-focused site showcasing Axiom’s exclusive offerings.</p>
-    <button class="btn" onclick="window.open('https://axiomtechguru.com/', '_blank')">Live Demo</button>
-  </div>
-</div>
-
-<!-- Modal for Book Share -->
-<div id="popup-project-3" class="popup-project">
-  <div class="popup-content">
-    <span class="popup-close-3">&times;</span>
-    <h3>Book Share - Details</h3>
-    <p>Boosted community learning via accessible book sharing platform.</p>
-    <!-- <button class="btn" onclick="window.open('https://swapnilkanthiwar.netlify.app/', '_blank')">Live Demo</button> -->
-  </div>
-</div>
-
-<!-- Modal for Right Choice Tailor -->
-<div id="popup-project-4" class="popup-project">
-  <div class="popup-content">
-    <span class="popup-close-4">&times;</span>
-    <h3>Right Choice Tailor - Details</h3>
-    <p>Developed website for showcasing tailoring services and customer engagement.</p>
-    <!-- <button class="btn" onclick="window.open('https://swapnilkanthiwar.github.io/Login-UI/', '_blank')">Live Demo</button> -->
-  </div>
-</div>
-
-<!-- Modal for Cash Calculator -->
-<div id="popup-project-5" class="popup-project">
-  <div class="popup-content">
-    <span class="popup-close-5">&times;</span>
-    <h3>Cash Calculator - Details</h3>
-    <p>Simplified currency calculation process for users and small businesses.</p>
-    <button class="btn" onclick="window.open('https://skanthiwar.github.io/cash-calculator/', '_blank')">Live Demo</button>
-  </div>
-</div>
-
-<!-- Modal for Adarsh Classes -->
-<div id="popup-project-6" class="popup-project">
-  <div class="popup-content">
-    <span class="popup-close-6">&times;</span>
-    <h3>Adarsh Classes - Details</h3>
-    <p>Crafted a fresh digital identity for Adarsh coaching brand.</p>
-    <button class="btn" onclick="window.open('https://adarshclasses.co.in/', '_blank')">Live Demo</button>
-  </div>
-</div>
-
-<!-- ===== Testimonials Section ===== -->
-<section class="section testimonials fade-in" id="testimonials">
-  <div class="container">
-    <h2 class="section-title">What People Say</h2>
-    <div class="testimonials-grid">
-      <blockquote class="testimonial-card">
-        <p>"Swapnil is a highly creative and dependable UI/UX designer."</p>
-        <footer>– Priya Sharma, Project Manager</footer>
-      </blockquote>
-      <blockquote class="testimonial-card">
-        <p>"An absolute team player with great UX delivery."</p>
-        <footer>– Rahul Jain, Developer Lead</footer>
-      </blockquote>
-      <blockquote class="testimonial-card">
-        <p>"Working with Swapnil was an amazing experience."</p>
-        <footer>– Anjali Mehta, UX Researcher</footer>
-      </blockquote>
-    </div>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer class="swapnil-footer">
-  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
-    <p>&copy; Swapnil Kanthiwar. All rights reserved.</p>
-    <div class="footer-links">
-  <a href="mailto:skanthiwar1@gmail.com" aria-label="Email">
-    <i class="fas fa-envelope"></i>
-  </a>
-  <a href="https://www.linkedin.com/in/swapnil-kanthiwar-648906176" target="_blank" aria-label="LinkedIn">
-    <i class="fab fa-linkedin"></i>
-  </a>
-  <a href="projects.html" aria-label="Projects">
-    <i class="fas fa-folder-open"></i>
-  </a>
-  <a href="https://github.com/skanthiwar" target="_blank" aria-label="GitHub">
-    <i class="fab fa-github"></i>
-  </a>
-</div>
-  </div>
-</footer>
-
-<!-- Bootstrap JS Bundle (includes Popper.js) -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-<script>
-  // Speak the welcome message once on every page load
-  window.addEventListener("load", () => {
-    if ('speechSynthesis' in window) {
-      const message = new SpeechSynthesisUtterance("Welcome to Swapnil Kanthiwar's portfolio.");
-      message.rate = 1;
-      message.pitch = 1;
-      message.volume = 1;
-
-      // Ensure voices are loaded before speaking
-      const voices = speechSynthesis.getVoices();
-      if (voices.length > 0) {
-        speechSynthesis.speak(message);
-      } else {
-        // Some browsers load voices asynchronously
-        speechSynthesis.onvoiceschanged = () => {
-          speechSynthesis.speak(message);
-        };
-      }
-    }
-  });
-</script>
-
-  
-    <script src="js/script.js"></script>
-
-    <script src="https://cdn.jsdelivr.net/npm/typeit@8.7.1/dist/index.umd.js"></script>
-<script>
-  new TypeIt("#typed-role", {
-    strings: [
-      "Fullstack Developer · UI/UX Designer",
-      "Specialist in GoHighLevel CRM Automation",
-      "Building Responsive & Scalable Web Apps",
-      "Delivering Clean Code & Creative Designs",
-      "Transforming Ideas into Digital Solutions"
-    ],
-    speed: 65,
-    deleteSpeed: 80,
-    nextStringDelay: 800,  // faster transition
-    breakLines: false,
-    loop: true,
-    waitUntilVisible: false // remove delay
-  }).go();
-</script>
-
-
-<a href="https://wa.me/917385738607" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
-  <img src="assets/images/whatsapp-icon.png" alt="WhatsApp Icon">
-</a>
-
-<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.3/dist/vanilla-tilt.min.js"></script>
-<script>
-  VanillaTilt.init(document.querySelectorAll(".featured-box-1"), {
-    max: 10,
-    speed: 400,
-    glare: true,
-    "max-glare": 0.2
-  });
-</script>
-
-<script>
-    function updateClock() {
-    const now = new Date();
-    const hours = now.getHours().toString().padStart(2, '0');
-    const minutes = now.getMinutes().toString().padStart(2, '0');
-    const seconds = now.getSeconds().toString().padStart(2, '0');
-    const currentTime = `${hours}:${minutes}:${seconds}`;
-    document.getElementById("live-clock").textContent = currentTime;
-  }
-
-  setInterval(updateClock, 1000);
-  updateClock(); // Initial call
-</script>
-
-<script>
-  const greeting = document.getElementById("greeting-message");
-  const hour = new Date().getHours();
-
-  let text = "Hello!";
-  if (hour < 12) text = "Good Morning, Swapnil ☀️";
-  else if (hour < 17) text = "Good Afternoon, Swapnil 🌤️";
-  else if (hour < 20) text = "Good Evening, Swapnil 🌇";
-  else text = "Good Night, Swapnil 🌙";
-
-  greeting.textContent = text;
-</script>
-
-
-<div class="live-clock" id="live-clock"></div>  
-
+  <script src="js/script.js"></script>
 </body>
 </html>
