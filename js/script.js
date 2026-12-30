@@ -1,150 +1,123 @@
-// Nav toggle
+// Shared behaviour for every page. Each block checks that its elements exist.
+(() => {
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = matchMedia('(pointer: fine)').matches;
 
-  document.addEventListener("DOMContentLoaded", () => {
-    const navbarCollapse = document.getElementById("navbarNav");
-    const navbarToggler = document.querySelector(".navbar-toggler");
-    const navLinks = document.querySelectorAll(".swapnil-header .nav-link");
+  // Header state and scroll progress
+  const header = $('.site-header');
+  const progress = $('.progress');
+  const onScroll = () => {
+    header.classList.toggle('scrolled', scrollY > 10);
+    const max = document.documentElement.scrollHeight - innerHeight;
+    progress.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 
-    // Toggle navbar on toggler click
-    navbarToggler.addEventListener("click", () => {
-      const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navbarCollapse);
-      if (navbarCollapse.classList.contains("show")) {
-        bsCollapse.hide();
-      } else {
-        bsCollapse.show();
-        navbarCollapse.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
+  // Mobile menu
+  const toggle = $('.nav-toggle');
+  const links = $('.nav-links');
+  const setMenu = open => {
+    links.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  };
+  toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  document.addEventListener('click', e => { if (!e.target.closest('.site-header')) setMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+  // Scroll reveal
+  const observer = new IntersectionObserver(entries => {
+    entries.filter(e => e.isIntersecting).forEach(({ target }) => {
+      target.classList.add('in');
+      observer.unobserve(target);
     });
+  }, { threshold: 0.12 });
+  $$('.reveal').forEach(el => observer.observe(el));
 
-    // Close on nav-link click
-    navLinks.forEach(link => {
-      link.addEventListener("click", () => {
-        if (navbarCollapse.classList.contains("show")) {
-          bootstrap.Collapse.getInstance(navbarCollapse)?.hide();
-        }
-      });
-    });
-
-    // Close when clicking outside
-    document.addEventListener("click", (e) => {
-      if (
-        navbarCollapse.classList.contains("show") &&
-        !navbarCollapse.contains(e.target) &&
-        !navbarToggler.contains(e.target)
-      ) {
-        bootstrap.Collapse.getInstance(navbarCollapse)?.hide();
-      }
-    });
-
-    // Close on scroll + apply header shadow
-    window.addEventListener("scroll", () => {
-      if (navbarCollapse.classList.contains("show")) {
-        bootstrap.Collapse.getInstance(navbarCollapse)?.hide();
-      }
-
-      const header = document.querySelector(".swapnil-header");
-      if (window.scrollY > 10) {
-        header.classList.add("scrolled");
-      } else {
-        header.classList.remove("scrolled");
-      }
-    });
-  });
-
-  // Global cursor trail effect
-console.log("🔥 script.js is loaded");
-
-  document.addEventListener("DOMContentLoaded", () => {
-    const dot = document.createElement("div");
-    dot.className = "cursor-dot";
-    document.body.appendChild(dot);
-
-    document.addEventListener("mousemove", (e) => {
-      dot.style.left = `${e.clientX}px`;
-      dot.style.top = `${e.clientY}px`;
-
-      const trail = document.createElement("div");
-      trail.className = "cursor-trail";
-      trail.style.left = `${e.clientX}px`;
-      trail.style.top = `${e.clientY}px`;
-      document.body.appendChild(trail);
-
-      setTimeout(() => trail.remove(), 800);
+  // Count-up numbers
+  const counter = new IntersectionObserver(entries => {
+    entries.filter(e => e.isIntersecting).forEach(({ target }) => {
+      counter.unobserve(target);
+      const end = Number(target.dataset.count);
+      const start = performance.now();
+      const step = now => {
+        const t = Math.min((now - start) / 1200, 1);
+        target.textContent = Math.round(end * (1 - (1 - t) ** 3)) + '+';
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
     });
   });
+  if (!calm) $$('[data-count]').forEach(el => counter.observe(el));
 
-// Featured Project
-const modals = [
-    { trigger: ".popup-trigger-1", popup: "#popup-project-1", close: ".popup-close-1" },
-    { trigger: ".popup-trigger-2", popup: "#popup-project-2", close: ".popup-close-2" },
-    { trigger: ".popup-trigger-3", popup: "#popup-project-3", close: ".popup-close-3" },
-    { trigger: ".popup-trigger-4", popup: "#popup-project-4", close: ".popup-close-4" },
-    { trigger: ".popup-trigger-5", popup: "#popup-project-5", close: ".popup-close-5" },
-    { trigger: ".popup-trigger-6", popup: "#popup-project-6", close: ".popup-close-6" },
-  ];
-
-  modals.forEach(({ trigger, popup, close }) => {
-    document.querySelector(trigger).addEventListener("click", () => {
-      document.querySelector(popup).style.display = "block";
-    });
-
-    document.querySelector(close).addEventListener("click", () => {
-      document.querySelector(popup).style.display = "none";
-    });
-
-    window.addEventListener("click", (e) => {
-      if (e.target === document.querySelector(popup)) {
-        document.querySelector(popup).style.display = "none";
+  // Pointer glow and card spotlight (mouse only)
+  if (finePointer && !calm) {
+    const glow = document.createElement('div');
+    glow.className = 'cursor-glow';
+    document.body.appendChild(glow);
+    addEventListener('pointermove', e => {
+      glow.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+      const card = e.target.closest?.('.card');
+      if (card) {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
       }
+    }, { passive: true });
+  }
+
+  // Typing effect in the hero
+  const role = $('#typed-role');
+  if (role && !calm) {
+    const lines = JSON.parse(role.dataset.lines);
+    let line = 0, len = lines[0].length, deleting = true;
+    const tick = () => {
+      len += deleting ? -1 : 1;
+      role.textContent = lines[line].slice(0, len);
+      let wait = deleting ? 30 : 60;
+      if (!deleting && len === lines[line].length) { deleting = true; wait = 1800; }
+      else if (deleting && len === 0) { deleting = false; line = (line + 1) % lines.length; wait = 300; }
+      setTimeout(tick, wait);
+    };
+    setTimeout(tick, 2000);
+  }
+
+  // Time-of-day greeting
+  const greeting = $('#greeting');
+  if (greeting) {
+    const hour = new Date().getHours();
+    greeting.textContent = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
+  }
+
+  // Project filter
+  const filters = $$('.filter-btn');
+  filters.forEach(btn => btn.addEventListener('click', () => {
+    filters.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    $$('.project').forEach(card => {
+      card.hidden = btn.dataset.filter !== 'all' && card.dataset.category !== btn.dataset.filter;
     });
-  });
+  }));
 
-// Projects Page
-
-// Filter Logic for Projects
-document.addEventListener('DOMContentLoaded', function() {
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('.project-card');
-
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const filter = btn.getAttribute('data-filter');
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      projectCards.forEach(card => {
-        const category = card.getAttribute('data-category');
-        if (filter === 'all' || category === filter) {
-          card.style.display = '';
-        } else {
-          card.style.display = 'none';
-        }
-      });
-    });
-  });
-});
-
-
-// Modal Logic
-document.querySelectorAll('.btn-modal').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const target = btn.getAttribute('data-target');
-        const modal = document.getElementById(target);
-        if (modal) modal.style.display = 'flex';
-    });
-});
-
-document.querySelectorAll('.close-modal').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const target = btn.getAttribute('data-target');
-        const modal = document.getElementById(target);
-        if (modal) modal.style.display = 'none';
-    });
-});
-
-window.addEventListener('click', e => {
-    if (e.target.classList.contains('modal')) {
-        e.target.style.display = 'none';
-    }
-});
+  // Project dialog, filled from the clicked card
+  const dialog = $('#project-dialog');
+  if (dialog) {
+    $$('[data-details]').forEach(btn => btn.addEventListener('click', () => {
+      const card = btn.closest('.project');
+      const img = $('.project-media img', card);
+      const live = $('a[data-live]', card);
+      Object.assign($('img', dialog), { src: img.getAttribute('src'), alt: img.alt });
+      $('.project-role', dialog).textContent = $('.project-role', card).textContent;
+      $('h3', dialog).textContent = $('h3', card).textContent;
+      $('.dialog-text', dialog).innerHTML = $('.project-more', card).innerHTML;
+      $('.tags', dialog).innerHTML = $('.tags', card).innerHTML;
+      const link = $('.btn', dialog);
+      link.hidden = !live;
+      if (live) link.href = live.href;
+      dialog.showModal();
+    }));
+    $('.dialog-close', dialog).addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+  }
+})();
