@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skanthiwar.github.io/swapnil-kanthiwar-portfolio/sitemap.xml

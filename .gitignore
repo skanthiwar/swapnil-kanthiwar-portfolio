@@ -1,0 +1,12 @@
+# Original photo; the site uses the resized copy in assets/images/web/
+assets/images/Swapnil-Profile.png
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Secrets
+.env
+.env.*

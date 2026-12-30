@@ -358,3 +358,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   .stats { grid-template-columns: 1fr; }
   .contact-list .card { gap: 12px; padding: 14px; font-size: .86rem; }
 }
+
+/* 404 page */
+.not-found { min-height: 70vh; display: grid; align-content: center; }
+.not-found .hero-actions { justify-content: center; margin-top: 28px; }
