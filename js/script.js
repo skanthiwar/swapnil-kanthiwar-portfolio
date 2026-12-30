@@ -94,8 +94,13 @@
   // Contact form: hand the message to WhatsApp or the visitor's email app
   const form = $('#contact-form');
   if (form) {
+    // "required" alone accepts spaces, so treat a blank value as empty
+    const fields = [form.elements.name, form.elements.message];
+    fields.forEach(f => f.addEventListener('input', () => f.setCustomValidity('')));
     form.addEventListener('submit', e => {
       e.preventDefault();
+      fields.forEach(f => f.setCustomValidity(f.value.trim() ? '' : 'Please fill in this field.'));
+      if (!form.reportValidity()) return;
       const name = form.elements.name.value.trim();
       const text = `Hi Swapnil, I'm ${name}.\n\n${form.elements.message.value.trim()}`;
       if (e.submitter?.value === 'email') {
@@ -132,6 +137,7 @@
       link.hidden = !live;
       if (live) link.href = live.href;
       dialog.showModal();
+      $('.dialog-body', dialog).scrollTop = 0;
     }));
     $('.dialog-close', dialog).addEventListener('click', () => dialog.close());
     dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });

@@ -274,9 +274,12 @@ ul { list-style: none; margin: 0; padding: 0; }
   .tech-grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 760px) {
-  .nav-toggle { display: block; }
-  .nav-links { position: absolute; top: 76px; left: 16px; right: 16px; flex-direction: column; align-items: stretch; padding: 12px; border-radius: 18px; background: rgba(10, 14, 25, .97); border: 1px solid var(--line); display: none; }
-  .nav-links.open { display: flex; }
+  .js .nav-toggle { display: block; }
+  .js .nav-links { position: absolute; top: 76px; left: 16px; right: 16px; flex-direction: column; align-items: stretch; padding: 12px; border-radius: 18px; background: rgba(10, 14, 25, .97); border: 1px solid var(--line); display: none; }
+  .js .nav-links.open { display: flex; }
+  html:not(.js) .nav { height: auto; flex-wrap: wrap; padding-block: 12px; }
+  html:not(.js) .nav-links { flex-wrap: wrap; }
+  html:not(.js) .site-header { background: var(--bg); }
 }
 @media (max-width: 620px) {
   .section { padding: 72px 0; }
@@ -298,7 +301,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .backdrop { -webkit-mask-image: linear-gradient(#000 65%, transparent); mask-image: linear-gradient(#000 65%, transparent); }
 .section + .section:has(.cta) { padding-top: 0; }
 .btn[hidden] { display: none; }
-@media (max-width: 760px) { .nav-links { background: var(--bg-soft); box-shadow: 0 24px 50px -16px #000; } }
+@media (max-width: 760px) { .js .nav-links { background: var(--bg-soft); box-shadow: 0 24px 50px -16px #000; } }
 
 /* Mobile overlaps: keep the experience badge clear of the WhatsApp button,
  */
@@ -343,3 +346,15 @@ ul { list-style: none; margin: 0; padding: 0; }
 .page-hero.compact p { margin-bottom: 0; }
 .page-hero.compact + .section .filters { margin-bottom: 28px; }
 .project .badge.done { background: none; border: 1px solid var(--accent); color: var(--accent); }
+
+/* QA fixes: popup scrolling, tap targets, very small screens, lone cards */
+.dialog[open] { display: flex; flex-direction: column; max-height: calc(100% - 32px); }
+.dialog img { flex: none; height: min(220px, 30vh); }
+.dialog-body { overflow-y: auto; min-height: 0; overscroll-behavior: contain; }
+.project-actions .link-btn { min-height: 44px; }
+.project .project-body { padding-bottom: 14px; }
+@media (min-width: 621px) and (max-width: 960px) { .grid-3.thirds > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (max-width: 360px) {
+  .stats { grid-template-columns: 1fr; }
+  .contact-list .card { gap: 12px; padding: 14px; font-size: .86rem; }
+}
