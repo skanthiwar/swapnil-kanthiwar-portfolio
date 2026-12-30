@@ -24,7 +24,7 @@ This portfolio is crafted using **2025 design principles** with stunning **glass
 ⚙️ **Category-Based Project Filtering:** Instantly filter projects by tech or type  
 🎥 **Scroll Animations:** Smooth animations on hover and scroll (AOS)  
 🧠 **Interactive Project Cards:** With modals, live demos, and GitHub links  
-📨 **Functional Contact Form:** Powered by EmailJS – no backend required  
+📨 **Contact Form:** Sends the message through WhatsApp or email – no backend or third-party service  
 🚀 **Fast & Accessible:** Optimized for speed, accessibility, and usability  
 
 ---
@@ -36,7 +36,7 @@ This portfolio is crafted using **2025 design principles** with stunning **glass
 | **Frontend** | HTML5, CSS3, JavaScript (ES6+), Bootstrap |
 | **Backend**  | PHP, MySQL |
 | **Design**   | Figma, Canva |
-| **Integrations** | EmailJS, AOS |
+| **Integrations** | Google Maps |
 | **CMS** | WordPress (custom themes + plugins) |
 | **Deployment** | GitHub Pages |
 
@@ -88,7 +88,7 @@ My portfolio design reflects current web aesthetics focused on both beauty and u
 📎 **Portfolio:** [skanthiwar.github.io/swapnil-kanthiwar-portfolio](https://skanthiwar.github.io/swapnil-kanthiwar-portfolio/)  
 📧 **Email:** [skanthiwar1@gmail.com](mailto:skanthiwar1@gmail.com)  
 💼 **LinkedIn:** [linkedin.com/in/swapnil-kanthiwar-648906176](https://www.linkedin.com/in/swapnil-kanthiwar-648906176)  
-📬 **Contact Form:** Available on the portfolio (powered by EmailJS)
+📬 **Contact Form:** Available on the portfolio (sends through WhatsApp or email)
 
 ---
 

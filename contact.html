@@ -43,7 +43,7 @@
       <div class="container">
         <span class="eyebrow">Contact</span>
         <h1>Let's Connect &amp; Build <span class="gradient-text">Something Great.</span></h1>
-        <p>Interested in working together or just want to say hi? Feel free to reach out!</p>
+        <p>Have a role, a project or a question? Send me a message.</p>
       </div>
     </section>
 
@@ -57,9 +57,18 @@
           <li><a class="card" href="https://github.com/skanthiwar" target="_blank" rel="noopener"><span class="icon-box"><i class="fab fa-github" aria-hidden="true"></i></span><span><small>GitHub</small>skanthiwar</span></a></li>
           <li><div class="card info"><span class="icon-box"><i class="fas fa-location-dot" aria-hidden="true"></i></span><span><small>Location</small>Nagpur, Maharashtra, India</span></div></li>
         </ul>
-        <div class="card form-card reveal">
-          <iframe id="JotFormIFrame-251871553129460" title="Feedback form" src="https://form.jotform.com/251871553129460" allow="geolocation; microphone; camera; fullscreen; payment" scrolling="no"></iframe>
-        </div>
+        <form class="card contact-form reveal" id="contact-form">
+          <h2>Tell me about it</h2>
+          <label for="cf-name">Your name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="6" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" value="whatsapp"><i class="fab fa-whatsapp" aria-hidden="true"></i> Send on WhatsApp</button>
+            <button type="submit" class="btn" value="email"><i class="fas fa-envelope" aria-hidden="true"></i> Send by email</button>
+          </div>
+          <p class="form-note">This opens WhatsApp or your email app with your message filled in. Press send there to deliver it.</p>
+        </form>
       </div>
     </section>
 
@@ -67,17 +76,14 @@
       <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">Location</span>
-        <h2>Find me here</h2>
-        <p>Based in Nagpur, India.</p>
+        <h2>Where I'm based</h2>
+        <p>Nagpur, Maharashtra, in the middle of India.</p>
       </div>
         <div class="map reveal">
           <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3722.151521903597!2d79.00543247530318!3d21.10652448056238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDA2JzIzLjUiTiA3OcKwMDAnMjguOCJF!5e0!3m2!1sen!2sin!4v1748701648925!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps location in Nagpur" allowfullscreen></iframe>
         </div>
       </div>
     </section>
-
-    <script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
-    <script>window.jotformEmbedHandler && window.jotformEmbedHandler("iframe[id='JotFormIFrame-251871553129460']", "https://form.jotform.com/");</script>
   </main>
 
   <footer class="site-footer">

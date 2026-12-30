@@ -91,6 +91,22 @@
     greeting.textContent = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
   }
 
+  // Contact form: hand the message to WhatsApp or the visitor's email app
+  const form = $('#contact-form');
+  if (form) {
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = form.elements.name.value.trim();
+      const text = `Hi Swapnil, I'm ${name}.\n\n${form.elements.message.value.trim()}`;
+      if (e.submitter?.value === 'email') {
+        const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
+        location.href = `mailto:swapnilkanthiwar1@gmail.com?subject=${subject}&body=${encodeURIComponent(text)}`;
+      } else {
+        window.open(`https://wa.me/917385738607?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      }
+    });
+  }
+
   // Project filter
   const filters = $$('.filter-btn');
   filters.forEach(btn => btn.addEventListener('click', () => {
