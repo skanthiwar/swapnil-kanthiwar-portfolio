@@ -21,7 +21,7 @@ My personal site. I'm a front-end developer in Nagpur, India, working mainly on 
 | [Portfolio website](https://skanthiwar.github.io/swapnil-kanthiwar-portfolio/) | Personal website (this repository) | HTML, CSS, JavaScript | Completed |
 | [Village Mart](https://villagemart.shop/) | E-commerce website | WordPress, WooCommerce | Completed |
 | [Axiom TechGuru](https://axiomtechguru.com/) | Corporate website | HTML, CSS, Bootstrap, JavaScript | Completed |
-| [QuoteCraft AI](https://quotecraft-ai-ten.vercel.app/) | GST-ready quotes and proposals | Next.js | In progress |
+| [QuoteCraft AI](https://quotecraft-ai-ten.vercel.app/) | GST-ready quotes and proposals | Next.js, TypeScript, Neon Postgres, Tailwind CSS, Gemini API | In progress |
 
 ## How it's built
 
